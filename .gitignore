@@ -1,0 +1,9 @@
+# .gitignore
+__pycache__/
+.venv/
+.env
+.DS_Store
+model/*.h5
+model/saved_model/
+*.pyc
+.vscode/
